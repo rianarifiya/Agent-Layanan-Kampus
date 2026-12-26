@@ -58,7 +58,7 @@ for msg in st.session_state.messages:
           with st.expander("Lihat Hasil Analisis"):
             col1, col2 = st.columns(2)
             col1.metric("Intent", msg["analysis"]["intent"], f"Conf: {msg['analysis']['confidence']}")
-            col2.metric("Sentimen", msg["analysis"]["sentiment"].capitalize(), f"Score: {msg['analysis']['score']}")
+            col2.metric("Sentimen", msg["analysis"]["sentiment"].capitalize(), f"Score: {msg['analysis']['sentiment_score']}")
 
 if prompt := st.chat_input("Contoh: Saya tidak bisa login portal SALAM karena portal tersebut error"):
     st.session_state.messages.append({"role": "user", "content": prompt})
