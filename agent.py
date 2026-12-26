@@ -80,7 +80,7 @@ class CampusAgent:
         "tersedia di pengumuman resmi bagian Pendaftaran Beasiswa. Boleh sebutkan nama beasiswa yang ingin Anda tanyakan?"
     )
 
-  def _tool_kendala_login_salam_lms_atau_fasilitas(self, text: str, context: Dict[str, Any]) -> str:
+  def _tool_kendala_login_salam_lms_atau_fasilitas(self, text: str, analysis: Dict[str, Any]) -> str:
     if analysis["sentiment"] == "negetive":
       return (
           "Mohon maaf atas kendala teknis yang mengganggu aktivitas Anda. "
