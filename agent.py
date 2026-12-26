@@ -34,7 +34,7 @@ class CampusAgent:
     self.tools: Dict[str, Callable[[str, Dict[str, Any]], str]] = {
         "informasi KRS dan jadwal kuliah": self._tool_informasi_krs_dan_jadwal_kuliah,
         "pembayaran UKT dan keuangan": self._tool_pembayaran_ukt_dan_keuangan,
-        "pengajuan surat dan administrasi akademik": self._tool_pengajuan_surat_dan_administrasi_akademik,
+        "pengajuan surat dan administrasi akademik": self._tool_surat_administrasi,
         "informasi beasiswa dan kemahasiswaan": self._tool_informasi_beasiswa_dan_kemahasiswaan,
         "kendala login SALAM, LMS, atau fasilitas": self._tool_kendala_login_salam_lms_atau_fasilitas,
         "keluhan layanan kampus": self._tool_keluhan_layanan_kampus,
