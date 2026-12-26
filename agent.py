@@ -10,7 +10,7 @@ Original file is located at
 from typing import Dict, Any, Callable
 from transformers import pipeline
 
-class SimpleNLPAgent:
+class CampusAgent:
   def __init__(self):
     self.pipeline = pipeline(
         "zero-shot-classification",
