@@ -93,7 +93,7 @@ class CampusAgent:
         "silakan sertakan NIM, email kampus, dan detail kendala Anda."
     )
 
-  def _tool_keluhan_layanan_kampus(self, text: str, context: Dict[str, Any]) -> str:
+  def _tool_keluhan_layanan_kampus(self, text: str, analysis: Dict[str, Any]) -> str:
     if analysis["sentiment"] == "negative":
       return (
         "Mohon maaf atas ketidaknyamanan yang Anda alami. "
