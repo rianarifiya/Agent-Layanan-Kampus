@@ -14,7 +14,7 @@ class CampusAgent:
   def __init__(self):
     self.intent_classifier = pipeline(
         "zero-shot-classification",
-        model="StevenLimcorn/indonesian-roberta-indonli"
+        model="StevenLimcorn/indo-roberta-indonli"
     )
     self.sentiment_analyzer = pipeline(
         "sentiment-analysis",
