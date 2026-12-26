@@ -7,8 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/15h7CQaIv19godcSxrIrkoNnuyaSmPT7D
 """
 
-!pip install -q streamlit
-
 import streamlit as st
 from agent import CampusAgent
 
