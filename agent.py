@@ -12,7 +12,7 @@ from transformers import pipeline
 
 class CampusAgent:
   def __init__(self):
-    self.pipeline = pipeline(
+    self.intent_classifier = pipeline(
         "zero-shot-classification",
         model="facebook/bart-large-mnli"
     )
