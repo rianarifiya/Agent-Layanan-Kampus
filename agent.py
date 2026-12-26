@@ -66,7 +66,7 @@ class CampusAgent:
         "Untuk pengajuan cicilan atau dispensasi, silakan siapkan surat permohonan dan berkas pendukung ke bagian keuangan."
     )
 
-  def _tool__pengajuan_surat_dan_administrasi_akademik(self, text: str, context: Dict[str, Any]) -> str:
+  def _tool_surat_administrasi(self, text: str, context: Dict[str, Any]) -> str:
     return (
         "Pertanyaan Anda terkait Pengajuan Surat dan Administrasi Akademik.\n\n"
         "Pengajuan surat keterangan aktif kuliah, transkrip nilai, legalisir, atau surat pengantar magang/riset "
